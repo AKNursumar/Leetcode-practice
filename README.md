@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/AKNursumar/Leetcode-practice/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/AKNursumar/Leetcode-practice/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/AKNursumar/Leetcode-practice/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/AKNursumar/Leetcode-practice/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AKNursumar/Leetcode-practice/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/AKNursumar/Leetcode-practice/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/AKNursumar/Leetcode-practice/tree/master/0191-number-of-1-bits) |
@@ -586,4 +588,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/AKNursumar/Leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
