@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AKNursumar/Leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AKNursumar/Leetcode-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/AKNursumar/Leetcode-practice/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/AKNursumar/Leetcode-practice/tree/master/0125-valid-palindrome) |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/AKNursumar/Leetcode-practice/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/AKNursumar/Leetcode-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0213-house-robber-ii) |
@@ -541,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AKNursumar/Leetcode-practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Interactive
@@ -595,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/AKNursumar/Leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0090-subsets-ii](https://github.com/AKNursumar/Leetcode-practice/tree/master/0090-subsets-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AKNursumar/Leetcode-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
